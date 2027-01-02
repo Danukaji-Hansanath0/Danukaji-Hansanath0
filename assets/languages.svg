@@ -33,13 +33,13 @@
     <g transform="translate(160 165)">
       <g class="ring"><g transform="rotate(-90)">
           <circle r="70" fill="none" stroke="royalblue" stroke-width="24" stroke-dasharray="193.2 246.6" stroke-dashoffset="-0.0"/>
-          <circle r="70" fill="none" stroke="dodgerblue" stroke-width="24" stroke-dasharray="108.5 331.3" stroke-dashoffset="-195.2"/>
-          <circle r="70" fill="none" stroke="steelblue" stroke-width="24" stroke-dasharray="33.1 406.7" stroke-dashoffset="-305.8"/>
-          <circle r="70" fill="none" stroke="lightskyblue" stroke-width="24" stroke-dasharray="29.4 410.4" stroke-dashoffset="-340.9"/>
-          <circle r="70" fill="none" stroke="cornflowerblue" stroke-width="24" stroke-dasharray="18.7 421.1" stroke-dashoffset="-372.3"/>
-          <circle r="70" fill="none" stroke="lightblue" stroke-width="24" stroke-dasharray="17.0 422.8" stroke-dashoffset="-393.0"/>
-          <circle r="70" fill="none" stroke="deepskyblue" stroke-width="24" stroke-dasharray="11.9 427.9" stroke-dashoffset="-412.0"/>
-          <circle r="70" fill="none" stroke="lightsteelblue" stroke-width="24" stroke-dasharray="11.9 427.9" stroke-dashoffset="-425.9"/>
+          <circle r="70" fill="none" stroke="dodgerblue" stroke-width="24" stroke-dasharray="109.0 330.9" stroke-dashoffset="-195.2"/>
+          <circle r="70" fill="none" stroke="steelblue" stroke-width="24" stroke-dasharray="33.0 406.8" stroke-dashoffset="-306.2"/>
+          <circle r="70" fill="none" stroke="lightskyblue" stroke-width="24" stroke-dasharray="29.3 410.5" stroke-dashoffset="-341.2"/>
+          <circle r="70" fill="none" stroke="cornflowerblue" stroke-width="24" stroke-dasharray="18.6 421.2" stroke-dashoffset="-372.5"/>
+          <circle r="70" fill="none" stroke="lightblue" stroke-width="24" stroke-dasharray="16.9 422.9" stroke-dashoffset="-393.1"/>
+          <circle r="70" fill="none" stroke="deepskyblue" stroke-width="24" stroke-dasharray="11.9 428.0" stroke-dashoffset="-412.1"/>
+          <circle r="70" fill="none" stroke="lightsteelblue" stroke-width="24" stroke-dasharray="11.9 428.0" stroke-dashoffset="-426.0"/>
       </g></g>
       <text y="-2" text-anchor="middle" font-size="22" font-weight="800" fill="url(#ink)">Java</text>
       <text y="22" text-anchor="middle" font-size="15" fill="lightblue">44%</text>
@@ -50,22 +50,22 @@
     <text x="348" y="104" font-size="15" font-weight="700" fill="aliceblue">Java</text>
     <text x="618" y="104" font-size="14" fill="lightskyblue" text-anchor="end">44.4%</text>
     <rect x="348" y="114" width="270" height="8" rx="4" fill="dodgerblue" fill-opacity="0.12"/>
-    <rect class="grow" x="348" y="114" width="119.9" height="8" rx="4" fill="royalblue"/>
+    <rect class="grow" x="348" y="114" width="119.8" height="8" rx="4" fill="royalblue"/>
     <g transform="translate(334 146) scale(0.42)" fill="dodgerblue"><use class="sway" href="#p" xlink:href="#p"/></g>
     <text x="348" y="150" font-size="15" font-weight="700" fill="aliceblue">TypeScript</text>
-    <text x="618" y="150" font-size="14" fill="lightskyblue" text-anchor="end">25.1%</text>
+    <text x="618" y="150" font-size="14" fill="lightskyblue" text-anchor="end">25.2%</text>
     <rect x="348" y="160" width="270" height="8" rx="4" fill="dodgerblue" fill-opacity="0.12"/>
-    <rect class="grow" x="348" y="160" width="67.8" height="8" rx="4" fill="dodgerblue"/>
+    <rect class="grow" x="348" y="160" width="68.1" height="8" rx="4" fill="dodgerblue"/>
     <g transform="translate(334 192) scale(0.42)" fill="steelblue"><use class="sway" href="#p" xlink:href="#p"/></g>
     <text x="348" y="196" font-size="15" font-weight="700" fill="aliceblue">Python</text>
     <text x="618" y="196" font-size="14" fill="lightskyblue" text-anchor="end">8.0%</text>
     <rect x="348" y="206" width="270" height="8" rx="4" fill="dodgerblue" fill-opacity="0.12"/>
-    <rect class="grow" x="348" y="206" width="21.6" height="8" rx="4" fill="steelblue"/>
+    <rect class="grow" x="348" y="206" width="21.5" height="8" rx="4" fill="steelblue"/>
     <g transform="translate(334 238) scale(0.42)" fill="lightskyblue"><use class="sway" href="#p" xlink:href="#p"/></g>
     <text x="348" y="242" font-size="15" font-weight="700" fill="aliceblue">Dart</text>
     <text x="618" y="242" font-size="14" fill="lightskyblue" text-anchor="end">7.1%</text>
     <rect x="348" y="252" width="270" height="8" rx="4" fill="dodgerblue" fill-opacity="0.12"/>
-    <rect class="grow" x="348" y="252" width="19.3" height="8" rx="4" fill="lightskyblue"/>
+    <rect class="grow" x="348" y="252" width="19.2" height="8" rx="4" fill="lightskyblue"/>
     <g transform="translate(654 100) scale(0.42)" fill="cornflowerblue"><use class="sway" href="#p" xlink:href="#p"/></g>
     <text x="668" y="104" font-size="15" font-weight="700" fill="aliceblue">PHP</text>
     <text x="938" y="104" font-size="14" fill="lightskyblue" text-anchor="end">4.7%</text>
@@ -75,19 +75,19 @@
     <text x="668" y="150" font-size="15" font-weight="700" fill="aliceblue">CSS</text>
     <text x="938" y="150" font-size="14" fill="lightskyblue" text-anchor="end">4.3%</text>
     <rect x="668" y="160" width="270" height="8" rx="4" fill="dodgerblue" fill-opacity="0.12"/>
-    <rect class="grow" x="668" y="160" width="11.7" height="8" rx="4" fill="lightblue"/>
+    <rect class="grow" x="668" y="160" width="11.6" height="8" rx="4" fill="lightblue"/>
     <g transform="translate(654 192) scale(0.42)" fill="deepskyblue"><use class="sway" href="#p" xlink:href="#p"/></g>
-    <text x="668" y="196" font-size="15" font-weight="700" fill="aliceblue">Rust</text>
+    <text x="668" y="196" font-size="15" font-weight="700" fill="aliceblue">HTML</text>
     <text x="938" y="196" font-size="14" fill="lightskyblue" text-anchor="end">3.2%</text>
     <rect x="668" y="206" width="270" height="8" rx="4" fill="dodgerblue" fill-opacity="0.12"/>
     <rect class="grow" x="668" y="206" width="8.5" height="8" rx="4" fill="deepskyblue"/>
     <g transform="translate(654 238) scale(0.42)" fill="lightsteelblue"><use class="sway" href="#p" xlink:href="#p"/></g>
-    <text x="668" y="242" font-size="15" font-weight="700" fill="aliceblue">HTML</text>
+    <text x="668" y="242" font-size="15" font-weight="700" fill="aliceblue">Rust</text>
     <text x="938" y="242" font-size="14" fill="lightskyblue" text-anchor="end">3.2%</text>
     <rect x="668" y="252" width="270" height="8" rx="4" fill="dodgerblue" fill-opacity="0.12"/>
     <rect class="grow" x="668" y="252" width="8.5" height="8" rx="4" fill="lightsteelblue"/>
 
-    <text x="925" y="285" font-size="11" fill="cornflowerblue" text-anchor="end">private + public repos · updated 2027-01-01</text>
+    <text x="925" y="285" font-size="11" fill="cornflowerblue" text-anchor="end">private + public repos · updated 2027-01-02</text>
     <rect x="1" y="1" width="958" height="298" rx="20" fill="none" stroke="dodgerblue" stroke-opacity="0.45" stroke-width="2"/>
   </g>
 </svg>
